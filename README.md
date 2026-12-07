@@ -102,7 +102,7 @@ Setting up an OpenFOAM case for coastal engineering requires assembling dozens o
 ### Install
 
 ```bash
-git clone https://gitlab.coria-cfd.fr/ali.mahdi/COAST.git
+git clone https://github/alimahdiiii/COAST.git
 cd COAST
 ./install.sh          # Install local tmux (no sudo) + add bin/ to PATH
 source ~/.bashrc
